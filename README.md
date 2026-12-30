@@ -1,9 +1,9 @@
 <p align="center">
-  <img alt="Harsh Hextech" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Harsh%20Hextech&fontSize=44&fontColor=ffffff" />
+  <img alt="Harsh Hextech" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Harsh%20Hextech&fontSize=48&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img alt="Building an AI home launcher. Learning AI/ML and full-stack development." src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+an+AI+home+launcher;Learning+AI%2FML+and+full-stack+development;Learn.+Build.+Innovate.+Repeat." />
+  <img alt="Let's Build the Future" src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=700&height=60&lines=Let's+Build+the+Future;AI+%7C+ML+%7C+Full-Stack;Learn.+Build.+Innovate.+Repeat." />
 </p>
 
 ## 💫 About Me
@@ -59,6 +59,24 @@ Exploring AI-powered solutions and smart software experiences.
   <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh-Hextech&theme=tokyo-night&area=true" />
 </p>
 
+## 🧠 Coding Insights
+
+<p align="center">
+  <img alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Harsh-Hextech&theme=tokyonight" />
+  <img alt="Most committed language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Harsh-Hextech&theme=tokyonight" />
+  <img alt="Most productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Harsh-Hextech&theme=tokyonight&utcOffset=5.5" />
+</p>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Harsh-Hextech/Harsh-Hextech/output/github-snake-dark.svg" />
+</p>
+
+<p align="center">
+  <img alt="Let's connect and build together" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Let's+connect+and+build+together" />
+</p>
+
 ## 📫 Connect With Me
 
 <p align="center">
@@ -68,5 +86,28 @@ Exploring AI-powered solutions and smart software experiences.
 </p>
 
 <p align="center">
-  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=100&section=footer" />
-</p>
+  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=100&section=footer&animation=twinkling" />
+</p>                                                                                                                                                name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/github-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}                   
