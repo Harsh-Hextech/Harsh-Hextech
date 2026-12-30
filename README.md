@@ -67,15 +67,6 @@ Exploring AI-powered solutions and smart software experiences.
   <img alt="Most productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Harsh-Hextech&theme=tokyonight&utcOffset=5.5" />
 </p>
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Harsh-Hextech/Harsh-Hextech/output/github-snake-dark.svg" />
-</p>
-
-<p align="center">
-  <img alt="Let's connect and build together" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Let's+connect+and+build+together" />
-</p>
 
 ## 📫 Connect With Me
 
