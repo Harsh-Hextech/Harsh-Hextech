@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 <br>🔭 I'm currently working on **Hex Technology** — exploring AI-powered solutions and smart software experiences.<br><br>👯 I'm looking to collaborate on **AI/ML, Open Source Projects, and Software Development**.<br><br>🤝 I'm looking for help with **AI integration, building scalable applications, and turning innovative ideas into real-world products**.<br><br>🌱 I'm currently learning **Python, Data Structures & Algorithms, AI/ML, and Full-Stack Development**.<br><br>💬 Ask me about **Python, Web Development, AI, Technology, and Project Building**.<br><br>⚡ Fun fact: I believe today's impossible ideas can become tomorrow's technology. Always curious, always building.**<br><br>🎯 My goal: Learn. Build. Innovate. Repeat.
 
 
